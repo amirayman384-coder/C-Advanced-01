@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace C__Advanced_01
+{
+    internal class Dog : Animal
+    {
+        // Helper class for Q15 and Q16.
+
+        public Dog() => Name = "Dog";
+    }
+}
